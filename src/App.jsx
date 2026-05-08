@@ -1,6 +1,7 @@
 import Tervehdys from "./components/Tervehdys";
 import Infolista from "./components/Infolista";
 import Linkkilista from "./components/Linkkilista";
+import Kayttajakortti from "./components/Kayttajakortti";
 
 function App() {
   const tiedot = ["React", "JavaScript", "CSS"];
@@ -12,11 +13,14 @@ function App() {
 
   return (
     <div>
-      <Tervehdys nimi="Ville" />
+      <h1>Tehtävä 1</h1>
       <Infolista taulukko={tiedot} />
 
-      <h2>Linkit</h2>
+      <h1>Tehtävä 2</h1>
       <Linkkilista lista={linkit} />
+
+      <h1>Tehtävä 3</h1>
+      <Kayttajakortti nimi="Ville" lista={["React", "JavaScript", "CSS"]} />
     </div>
   );
 }
